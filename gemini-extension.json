@@ -1,0 +1,10 @@
+{
+  "name": "sandbox",
+  "version": "0.1.0",
+  "description": "Find and run growth plays from real operators, straight from your AI, with the operator credited.",
+  "mcpServers": {
+    "sandbox": {
+      "httpUrl": "https://mcp.sandbox.co/mcp"
+    }
+  }
+}
