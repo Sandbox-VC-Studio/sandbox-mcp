@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.sandbox/mcp",
   "title": "sandbox.co",
-  "description": "Find and run growth plays from real operators, straight from your AI, with the operator credited.",
+  "description": "sandbox.co, the marketplace of growth plays: find and run operator playbooks from your AI.",
   "websiteUrl": "https://sandbox.co",
   "repository": {
     "url": "https://github.com/Sandbox-VC-Studio/sandbox-mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "icons": [
     {
       "src": "https://sandbox.co/logo512.png",
@@ -19,6 +19,10 @@
     }
   ],
   "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sandbox.co/public"
+    },
     {
       "type": "streamable-http",
       "url": "https://mcp.sandbox.co/mcp"
