@@ -1,20 +1,39 @@
 # sandbox.co MCP Server
 
-sandbox.co is a marketplace of growth plays and operator playbooks. Your AI can find a play for your goal, inspect its steps, apps, and workspace files, draft or edit playbooks, and credit the operator who wrote it. Approval and payment always happen inside sandbox.co. Sign in with your sandbox.co account over OAuth 2.1.
+sandbox.co is the marketplace of growth plays: step-by-step go-to-market playbooks written by real operators alongside a verified catalog of GTM tools with vendor-sourced pricing and live connection options.
 
-## Remote Endpoint
+## Remote Endpoints
 
-- **Server URL:** `https://mcp.sandbox.co/mcp`
-- **Transport:** Streamable HTTP
-- **Authentication:** OAuth 2.1 (PKCE S256, Dynamic Client Registration, and Client ID Metadata Documents)
+- **Public Catalog (no sign-in, read-only):** `https://mcp.sandbox.co/public` (Streamable HTTP, 5 read-only tools: `sandbox_public_play_search`, `sandbox_public_play_get`, `sandbox_public_app_search`, `sandbox_public_app_get`, `sandbox_public_app_compare`)
+- **Workspace MCP (OAuth 2.1 / scoped API keys):** `https://mcp.sandbox.co/mcp` (PKCE S256, Dynamic Client Registration, Client ID Metadata Documents; OAuth MCP never pays or approves payments)
 - **Setup Guide:** https://sandbox.co/connect-ai
+- **Developer Docs:** https://sandbox.co/mcp
 - **Server Card:** `https://mcp.sandbox.co/.well-known/mcp/server-card.json`
+- **Glama Connector:** https://glama.ai/mcp/connectors/co.sandbox/mcp
 
 ## Quick Setup
 
+### Gemini CLI Extension (Public Catalog)
+
+```bash
+gemini extensions install https://github.com/Sandbox-VC-Studio/sandbox-mcp
+```
+
 ### Claude / ChatGPT / Cursor / Windsurf / Codex
 
-Add a remote Streamable HTTP MCP server pointing to:
+For read-only catalog browsing without sign-in:
+
+```json
+{
+  "mcpServers": {
+    "sandbox": {
+      "url": "https://mcp.sandbox.co/public"
+    }
+  }
+}
+```
+
+For full workspace access (OAuth 2.1 sign-in):
 
 ```json
 {
@@ -26,13 +45,11 @@ Add a remote Streamable HTTP MCP server pointing to:
 }
 ```
 
-When prompted, sign in with your sandbox.co account via OAuth.
-
 ## Example Prompts
 
-- "Search available growth plays and tools in my sandbox.co workspace."
-- "Inspect my active growth playbook draft and summarize the next step."
-- "List the files in my sandbox.co workspace and read the strategy brief."
+- "Compare HubSpot and Attio using sandbox.co, including sourced pricing, free plan details, and live connection options."
+- "Find published LinkedIn growth plays on sandbox.co and walk me through the top featured play."
+- "Search my sandbox.co workspace playbooks and list active tasks."
 
 ## Legal & Support
 
