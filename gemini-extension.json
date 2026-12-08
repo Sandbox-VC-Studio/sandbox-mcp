@@ -1,10 +1,10 @@
 {
   "name": "sandbox",
-  "version": "0.1.0",
-  "description": "Find and run growth plays from real operators, straight from your AI, with the operator credited.",
+  "version": "0.2.0",
+  "description": "sandbox.co, the marketplace of growth plays: compare verified GTM tools and search published operator playbooks.",
   "mcpServers": {
     "sandbox": {
-      "httpUrl": "https://mcp.sandbox.co/mcp"
+      "httpUrl": "https://mcp.sandbox.co/public"
     }
   }
 }
